@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/utilities-numbers-banner-dark.png">
+  <img alt="utilities-numbers" src="art/utilities-numbers-banner-light.png">
+</picture>
+
 # Numbers Utilities
 > A PHP helper utility class for the immutable, fluent use and manipulation of numeric values
 
