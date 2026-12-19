@@ -3,9 +3,6 @@
   <img alt="utilities-numbers" src="art/utilities-numbers-banner-light.png">
 </picture>
 
-# Numbers Utilities
-> A PHP helper utility class for the immutable, fluent use and manipulation of numeric values
-
 [![Latest Stable Version](https://poser.pugx.org/myerscode/utilities-numbers/v/stable)](https://packagist.org/packages/myerscode/utilities-numbers)
 [![Total Downloads](https://poser.pugx.org/myerscode/utilities-numbers/downloads)](https://packagist.org/packages/myerscode/utilities-numbers)
 [![PHP Version Require](http://poser.pugx.org/myerscode/utilities-numbers/require/php)](https://packagist.org/packages/myerscode/utilities-numbers)
